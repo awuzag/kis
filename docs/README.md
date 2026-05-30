@@ -17,8 +17,8 @@ KIS Developers 포털의 국내주식 8개 카테고리와 SDK 구현에 필요�
 
 | 파일 | 역할 |
 | --- | --- |
-| `clients/kis/docs/domestic-stock-openapi-catalog.json` | 요청/응답 필드, 예시, TR ID 를 포함한 수집 catalog |
-| `clients/kis/docs/domestic-stock-api-inventory.md` | 카테고리별 API 목록과 TR ID 요약 |
+| `docs/domestic-stock-openapi-catalog.json` | 요청/응답 필드, 예시, TR ID 를 포함한 수집 catalog |
+| `docs/domestic-stock-api-inventory.md` | 카테고리별 API 목록과 TR ID 요약 |
 
 수집 범위는 다음과 같다.
 
@@ -58,7 +58,7 @@ provider id 는 `kis` 로 둔다.
 
 ## SDK 우선순위
 
-`clients/kis` 는 독립 Go module 로 둔다. HTTP client 기본 스택은
+`github.com/awuzag/kis` 는 독립 Go module 로 둔다. HTTP client 기본 스택은
 `github.com/go-resty/resty/v2` 로 한다.
 
 SDK 는 resty 가 제공하는 request building, JSON binding, retry hook, middleware
@@ -108,6 +108,6 @@ field catalog 를 바탕으로 별도 session manager 를 만든다.
 
 ## 관련 문서
 
-- `clients/kis/docs/feature-plan.md`
+- `docs/feature-plan.md`
 - `docs/architectures/provider/README.md`
 - `docs/providers/README.md`

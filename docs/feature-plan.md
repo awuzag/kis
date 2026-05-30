@@ -6,7 +6,7 @@
 연동한다.
 
 1차 목표는 포털 문서 수집과 API 표면 정리다. 2차 목표는 이 문서를 기반으로
-독립 Go SDK 인 `clients/kis` 를 만들고, 이후 `providers/kis` adapter 로 `mwosa`
+독립 Go SDK 인 `github.com/awuzag/kis` 를 만들고, 이후 `providers/kis` adapter 로 `mwosa`
 provider registry 에 연결하는 것이다.
 
 ## 배경
@@ -24,8 +24,8 @@ KIS provider 는 이 빈 곳을 채운다. 국내 리서치 흐름에서 사용�
 KIS 포털에서 국내주식 8개 카테고리와 SDK 의존 OAuth 문서를 수집했다.
 
 - 원천: `https://apiportal.koreainvestment.com/apiservice-category`
-- 수집 catalog: `clients/kis/docs/domestic-stock-openapi-catalog.json`
-- 요약 inventory: `clients/kis/docs/domestic-stock-api-inventory.md`
+- 수집 catalog: `docs/domestic-stock-openapi-catalog.json`
+- 요약 inventory: `docs/domestic-stock-api-inventory.md`
 - 국내주식 API 수: 186
 - OAuth 포함 총 API 수: 189
 
@@ -72,7 +72,7 @@ v1 은 시장 데이터 provider 로 제한한다.
   보존한다.
 - SDK MVP 후보 endpoint 를 표시한다.
 
-### 2. `clients/kis` Go SDK
+### 2. `github.com/awuzag/kis` Go SDK
 
 - 독립 Go module 로 만든다.
 - HTTP client 기본 스택은 `github.com/go-resty/resty/v2` 로 한다.
@@ -104,7 +104,7 @@ v1 은 시장 데이터 provider 로 제한한다.
 
 - 수집 catalog 와 inventory 가 repo 에 저장되어 있다.
 - v1 SDK endpoint 후보와 제외 범위가 문서화되어 있다.
-- `clients/kis` 구현자가 endpoint, TR ID, request/response field 를 repo 안에서
+- `github.com/awuzag/kis` 구현자가 endpoint, TR ID, request/response field 를 repo 안에서
   확인할 수 있다.
 - provider adapter 가 어떤 role 부터 등록할지 결정되어 있다.
 - 주문/계좌 API 가 v1 에 들어오지 않는 이유가 명확하다.

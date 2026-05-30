@@ -1,4 +1,4 @@
-module github.com/ev3rlit/mwosa/clients/kis
+module github.com/awuzag/kis
 
 go 1.25.6
 

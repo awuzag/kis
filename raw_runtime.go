@@ -4,7 +4,7 @@ import (
 	"context"
 	"strings"
 
-	"github.com/ev3rlit/mwosa/clients/kis/internal/generated/rawapi"
+	"github.com/awuzag/kis/internal/generated/rawapi"
 	"github.com/go-resty/resty/v2"
 	"github.com/samber/oops"
 )

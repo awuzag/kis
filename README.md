@@ -108,7 +108,7 @@ Live KIS API tests are behind the `e2e` build tag and the `KIS_E2E=1`
 environment gate. They are excluded from the default `go test ./...` run.
 
 ```bash
-cd clients/kis
+cd path/to/kis
 
 KIS_E2E=1 \
 KIS_APP_KEY="..." \
@@ -135,7 +135,7 @@ the issued token for the remaining requests. Useful optional variables:
 Real-domain-only tests must be run without the virtual domain:
 
 ```bash
-cd clients/kis
+cd path/to/kis
 
 KIS_E2E=1 \
 KIS_E2E_REAL_ONLY=1 \

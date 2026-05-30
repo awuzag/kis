@@ -3,7 +3,7 @@ package kis
 import (
 	"context"
 
-	"github.com/ev3rlit/mwosa/clients/kis/internal/generated/rawapi"
+	"github.com/awuzag/kis/internal/generated/rawapi"
 )
 
 type RawOperationMetadata = rawapi.OperationMetadata

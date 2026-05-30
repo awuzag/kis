@@ -9,7 +9,7 @@ import (
 	"testing"
 	"time"
 
-	kis "github.com/ev3rlit/mwosa/clients/kis"
+	kis "github.com/awuzag/kis"
 )
 
 const (
